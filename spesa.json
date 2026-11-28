@@ -36,15 +36,6 @@
     "compratore": "Giulia"
   },
   {
-    "id": "755c54fd-afba-4a9e-a9b4-387857a4efd2",
-    "prodotto": "Panini hamburger (GIULIA)",
-    "quantita": 3,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:53:19.745Z",
-    "dataAcquisto": "2026-11-27T17:57:46.791Z",
-    "compratore": "Giulia"
-  },
-  {
     "id": "2e283c26-2191-4358-bd54-b56b4530708c",
     "prodotto": "Sakebon pollo",
     "quantita": 1,
@@ -99,15 +90,6 @@
     "compratore": "Giulia"
   },
   {
-    "id": "bfc97fbc-3964-4fca-a2ca-37200b757161",
-    "prodotto": "Latte",
-    "quantita": 2,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:58:48.808Z",
-    "dataAcquisto": "2026-11-27T17:58:52.002Z",
-    "compratore": "Giulia"
-  },
-  {
     "id": "970d18d2-821a-4428-91c4-efbb29d8bf77",
     "prodotto": "Grottoli",
     "quantita": 1,
@@ -123,15 +105,6 @@
     "richiedente": "Giulia",
     "dataInserimento": "2026-11-27T13:59:05.497Z",
     "dataAcquisto": "2026-11-27T18:06:44.890Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "5d7d2e65-04a8-4e52-9270-98a234a9067c",
-    "prodotto": "Banane",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T14:00:03.763Z",
-    "dataAcquisto": "2026-11-27T17:55:50.753Z",
     "compratore": "Giulia"
   },
   {
