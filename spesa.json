@@ -1,77 +1,5 @@
 [
   {
-    "id": "ef70dcc0-0268-46cd-82e5-703a9c3b4c5d",
-    "prodotto": "Kinder Cars",
-    "quantita": 3,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:51:16.911Z",
-    "dataAcquisto": "2026-11-27T18:06:33.757Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "f60d86ae-47f6-41b7-a1b4-150bcdbea85f",
-    "prodotto": "Minestrone",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:51:34.881Z",
-    "dataAcquisto": "2026-11-27T18:11:53.029Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "b2a6e9f9-6cce-4a81-a58c-583eeaa02dc6",
-    "prodotto": "Affettati",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:51:49.532Z",
-    "dataAcquisto": "2026-11-27T18:05:11.860Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "81c008a5-ba96-4c66-acdb-1b22a13642c6",
-    "prodotto": "Red bull al cocco (al cocco) è di colore bianco",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:52:12.654Z",
-    "dataAcquisto": "2026-11-27T18:05:13.077Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "2e283c26-2191-4358-bd54-b56b4530708c",
-    "prodotto": "Sakebon pollo",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:54:02.795Z",
-    "dataAcquisto": "2026-11-27T18:01:04.318Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "7168bbc5-ecc6-4439-bc35-af1b86893550",
-    "prodotto": "Sakebon manzo",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:54:10.860Z",
-    "dataAcquisto": "2026-11-27T18:01:03.120Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "f6b91c8e-911c-421b-859d-9bf0a178b5f1",
-    "prodotto": "Calendario  Kinder Bueno",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:55:04.468Z",
-    "dataAcquisto": "2026-11-27T18:13:26.930Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "05ac40c9-9b91-442a-af6f-6c7ce3b1358d",
-    "prodotto": "Nuggets",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:55:09.880Z",
-    "dataAcquisto": "2026-11-27T18:10:37.807Z",
-    "compratore": "Giulia"
-  },
-  {
     "id": "4ebddc1a-caa0-4f1f-94ba-64703d258ecb",
     "prodotto": "Pollo aromatizzato già pronto all Eurospin (4 polli)",
     "quantita": 1,
@@ -79,41 +7,5 @@
     "dataInserimento": "2026-11-27T13:56:50.510Z",
     "dataAcquisto": "",
     "compratore": ""
-  },
-  {
-    "id": "1a4db562-558d-49ed-91f1-e7436dba0f61",
-    "prodotto": "Mozzarella",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:57:37.449Z",
-    "dataAcquisto": "2026-11-27T18:09:43.057Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "970d18d2-821a-4428-91c4-efbb29d8bf77",
-    "prodotto": "Grottoli",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:58:54.506Z",
-    "dataAcquisto": "2026-11-27T18:09:44.025Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "62da024c-1b5c-47fd-be57-62c6d73e97cd",
-    "prodotto": "Latte senza lattosio",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:59:05.497Z",
-    "dataAcquisto": "2026-11-27T18:06:44.890Z",
-    "compratore": "Giulia"
-  },
-  {
-    "id": "e851fa25-8ed3-43dd-8ab3-89f67b05be1b",
-    "prodotto": "Tubbettini (pasta)",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T14:00:18.528Z",
-    "dataAcquisto": "2026-11-27T18:09:28.225Z",
-    "compratore": "Giulia"
   }
 ]
