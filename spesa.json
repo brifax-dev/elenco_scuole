@@ -7,5 +7,14 @@
     "dataInserimento": "2026-11-27T13:56:50.510Z",
     "dataAcquisto": "2026-11-30T21:04:30.698Z",
     "compratore": "Fabrizio"
+  },
+  {
+    "id": "95996ccc-9cf7-4147-a4d5-9fd2aebe1c8a",
+    "prodotto": "Caffè macinato",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-11-30T21:04:49.386Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
