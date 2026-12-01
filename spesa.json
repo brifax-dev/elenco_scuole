@@ -34,5 +34,14 @@
     "dataInserimento": "2026-11-30T21:05:09.276Z",
     "dataAcquisto": "2026-12-01T07:30:33.790Z",
     "compratore": "Fabrizio"
+  },
+  {
+    "id": "700e6da6-d6b7-4369-b2eb-292d0024da4f",
+    "prodotto": "Patatine di mais",
+    "quantita": 1,
+    "richiedente": "Eleonora",
+    "dataInserimento": "2026-12-01T16:50:49.083Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
