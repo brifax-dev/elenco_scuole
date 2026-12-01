@@ -43,5 +43,14 @@
     "dataInserimento": "2026-12-01T16:50:49.083Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "d5d77c45-6910-4845-9a2c-47f26ead9638",
+    "prodotto": "Capocollo",
+    "quantita": 1,
+    "richiedente": "Eleonora",
+    "dataInserimento": "2026-12-01T18:33:48.064Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
