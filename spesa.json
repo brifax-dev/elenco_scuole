@@ -52,5 +52,14 @@
     "dataInserimento": "2026-12-01T18:33:48.064Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "b17ec933-c254-4890-97bb-3614d9df15bd",
+    "prodotto": "Capicollo",
+    "quantita": 1,
+    "richiedente": "Eleonora",
+    "dataInserimento": "2026-12-01T18:34:08.380Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
