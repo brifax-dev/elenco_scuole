@@ -34,14 +34,5 @@
     "dataInserimento": "2026-11-30T21:05:09.276Z",
     "dataAcquisto": "2026-12-01T07:30:33.790Z",
     "compratore": "Fabrizio"
-  },
-  {
-    "id": "192c64c8-9bf2-40a4-a7f9-bcba24e88053",
-    "prodotto": "Patatine di mais e formaggio di triangolo",
-    "quantita": 1,
-    "richiedente": "Eleonora",
-    "dataInserimento": "2026-12-01T16:50:02.781Z",
-    "dataAcquisto": "",
-    "compratore": ""
   }
 ]
