@@ -1,14 +1,5 @@
 [
   {
-    "id": "4ebddc1a-caa0-4f1f-94ba-64703d258ecb",
-    "prodotto": "Pollo aromatizzato già pronto all Eurospin (4 polli)",
-    "quantita": 1,
-    "richiedente": "Giulia",
-    "dataInserimento": "2026-11-27T13:56:50.510Z",
-    "dataAcquisto": "2026-11-30T21:04:30.698Z",
-    "compratore": "Fabrizio"
-  },
-  {
     "id": "95996ccc-9cf7-4147-a4d5-9fd2aebe1c8a",
     "prodotto": "Caffè macinato",
     "quantita": 1,
