@@ -1,23 +1,5 @@
 [
   {
-    "id": "95996ccc-9cf7-4147-a4d5-9fd2aebe1c8a",
-    "prodotto": "Caffè macinato",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-11-30T21:04:49.386Z",
-    "dataAcquisto": "2026-12-01T18:33:22.270Z",
-    "compratore": "Fabrizio"
-  },
-  {
-    "id": "da97997b-2d26-4ebe-9ea5-2addc284354d",
-    "prodotto": "Carta igienica",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-11-30T21:05:00.136Z",
-    "dataAcquisto": "2026-12-01T18:33:20.319Z",
-    "compratore": "Fabrizio"
-  },
-  {
     "id": "700e6da6-d6b7-4369-b2eb-292d0024da4f",
     "prodotto": "Patatine di mais",
     "quantita": 1,
