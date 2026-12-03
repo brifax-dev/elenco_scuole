@@ -25,5 +25,14 @@
     "dataInserimento": "2026-12-01T18:54:13.407Z",
     "dataAcquisto": "2026-12-02T19:09:46.058Z",
     "compratore": "Fabrizio"
+  },
+  {
+    "id": "9cb1688b-6c9b-4fa4-89cf-bc47ef75fa9f",
+    "prodotto": "Tovaglioli",
+    "quantita": 1,
+    "richiedente": "Eleonora",
+    "dataInserimento": "2026-12-03T06:28:31.320Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
