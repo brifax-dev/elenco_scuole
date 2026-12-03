@@ -9,24 +9,6 @@
     "compratore": ""
   },
   {
-    "id": "b17ec933-c254-4890-97bb-3614d9df15bd",
-    "prodotto": "Capicollo",
-    "quantita": 1,
-    "richiedente": "Eleonora",
-    "dataInserimento": "2026-12-01T18:34:08.380Z",
-    "dataAcquisto": "2026-12-02T19:09:48.475Z",
-    "compratore": "Fabrizio"
-  },
-  {
-    "id": "8fcbd14a-9a40-4463-a456-a55c11789c7c",
-    "prodotto": "Mozzarelle",
-    "quantita": 1,
-    "richiedente": "Eleonora",
-    "dataInserimento": "2026-12-01T18:54:13.407Z",
-    "dataAcquisto": "2026-12-02T19:09:46.058Z",
-    "compratore": "Fabrizio"
-  },
-  {
     "id": "fe8167e1-a6d7-440a-b46d-8caae77d74f0",
     "prodotto": "Patatine fritte",
     "quantita": 1,
