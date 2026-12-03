@@ -27,15 +27,6 @@
     "compratore": "Fabrizio"
   },
   {
-    "id": "9cb1688b-6c9b-4fa4-89cf-bc47ef75fa9f",
-    "prodotto": "Tovaglioli",
-    "quantita": 1,
-    "richiedente": "Eleonora",
-    "dataInserimento": "2026-12-03T06:28:31.320Z",
-    "dataAcquisto": "",
-    "compratore": ""
-  },
-  {
     "id": "fe8167e1-a6d7-440a-b46d-8caae77d74f0",
     "prodotto": "Patatine fritte",
     "quantita": 1,
