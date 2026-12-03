@@ -859,10 +859,10 @@
     "nome": "SPRITZ&ROLL",
     "proprietario": "Giuseppe",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301936",
-    "creditiRimanenti": 95,
-    "creditiSpesi": 257,
+    "creditiRimanenti": 10,
+    "creditiSpesi": 344,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 2,
+    "recuperoCreditiTagli": 4,
     "giocatori": [
       {
         "ruolo": "G",
@@ -969,7 +969,7 @@
         "codice": "6653/skylar-spencer",
         "crediti": 5,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -1007,9 +1007,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "C",
+        "giocatore": "BELLAMY Jerrell",
+        "codice": "",
+        "crediti": 87,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-10-22T07:53:00.000Z"
+    "forumLetto": "2026-11-28T14:41:00.000Z"
   },
   {
     "nome": "OBA",
