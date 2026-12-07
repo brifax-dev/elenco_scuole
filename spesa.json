@@ -7,14 +7,5 @@
     "dataInserimento": "2026-12-01T16:50:49.083Z",
     "dataAcquisto": "",
     "compratore": ""
-  },
-  {
-    "id": "f82bb00d-4381-486c-bddf-85634bda6451",
-    "prodotto": "Cotoletta",
-    "quantita": 1,
-    "richiedente": "Eleonora",
-    "dataInserimento": "2026-12-03T06:32:09.979Z",
-    "dataAcquisto": "2026-12-06T07:43:41.991Z",
-    "compratore": "Fabrizio"
   }
 ]
