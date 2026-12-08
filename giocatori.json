@@ -1237,31 +1237,31 @@
   },
   {
     "nome": "SMITH Mike",
-    "codice": "s",
+    "codice": "9467/mike-smith",
     "italiano": "no",
     "ruolo": "G"
   },
   {
     "nome": "LONATI Achille",
-    "codice": "",
+    "codice": "7126/achille-lonati",
     "italiano": "si",
     "ruolo": "G"
   },
   {
     "nome": "MINCHEV Yordan",
-    "codice": "",
+    "codice": "9617/yordan-minchev",
     "italiano": "no",
     "ruolo": "A"
   },
   {
     "nome": "BELLAMY Jerrell",
-    "codice": "",
+    "codice": "9619/jerrell-bellamy",
     "italiano": "no",
     "ruolo": "C"
   },
   {
     "nome": "COLEMAN Kendal",
-    "codice": "",
+    "codice": "9618/kendal-coleman",
     "italiano": "no",
     "ruolo": "AC"
   }
