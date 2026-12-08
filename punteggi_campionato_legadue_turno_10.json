@@ -1,0 +1,566 @@
+{
+  "turno": 10,
+  "serie": "Legadue",
+  "giocatori": [
+    {
+      "squadra": "La Effe",
+      "giocatore": "Holiday Aaron",
+      "valutazione": 2,
+      "minuti": 27,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Moore Charlie Edward",
+      "valutazione": 25,
+      "minuti": 34,
+      "valutazione_reale": 25
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Edwards Kessler",
+      "valutazione": 11,
+      "minuti": 19,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Onyema Ze'Rik",
+      "valutazione": 14,
+      "minuti": 17,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Olejniczak Dominik",
+      "valutazione": 8,
+      "minuti": 17,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Thompson Darius",
+      "valutazione": 21,
+      "minuti": 17,
+      "valutazione_reale": 16
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Carr Marcus",
+      "valutazione": 0,
+      "minuti": 0,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Alibegovic Amar",
+      "valutazione": 9,
+      "minuti": 20,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Loro Andrea",
+      "valutazione": 4,
+      "minuti": 23,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Brajkovic Luka",
+      "valutazione": 19,
+      "minuti": 26,
+      "valutazione_reale": 16
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Vital Christian",
+      "valutazione": -1,
+      "minuti": 25,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Stevenson Erik",
+      "valutazione": 27,
+      "minuti": 20,
+      "valutazione_reale": 27
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Chapman Brekkott",
+      "valutazione": 8,
+      "minuti": 34,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Olisevicius Osvaldas",
+      "valutazione": 15,
+      "minuti": 29,
+      "valutazione_reale": 15
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Olynyk Kelly",
+      "valutazione": 11,
+      "minuti": 20,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Brown Charles",
+      "valutazione": 32,
+      "minuti": 33,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Bortolani Giordano",
+      "valutazione": 2,
+      "minuti": 20,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Cappelletti Alessandro",
+      "valutazione": 0,
+      "minuti": 0,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Cale Myles",
+      "valutazione": 4,
+      "minuti": 24,
+      "valutazione_reale": 1
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Bayehe Jordan",
+      "valutazione": 10,
+      "minuti": 31,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Visconti Riccardo",
+      "valutazione": 3,
+      "minuti": 19,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Mascolo Bruno",
+      "valutazione": 0,
+      "minuti": 22,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Seljaas Zac",
+      "valutazione": 13,
+      "minuti": 28,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Parks Jordan",
+      "valutazione": 8,
+      "minuti": 26,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Tessitori Amedeo",
+      "valutazione": 24,
+      "minuti": 23,
+      "valutazione_reale": 24
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Candi Leonardo",
+      "valutazione": 11,
+      "minuti": 23,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Flaccadori Diego",
+      "valutazione": 1,
+      "minuti": 13,
+      "valutazione_reale": 1
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Grazulis Andrejs",
+      "valutazione": 3,
+      "minuti": 17,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Ricci Giampaolo",
+      "valutazione": 6,
+      "minuti": 21,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Bellamy Jerrell",
+      "valutazione": 8,
+      "minuti": 19,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Maddox Dante",
+      "valutazione": 8,
+      "minuti": 18,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Cole R.J.",
+      "valutazione": 20,
+      "minuti": 23,
+      "valutazione_reale": 20
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Melendez RJ",
+      "valutazione": 7,
+      "minuti": 25,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Jones Lajae",
+      "valutazione": 11,
+      "minuti": 30,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Wiltjer Kyle",
+      "valutazione": 0,
+      "minuti": 14,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Ruzzier Michele",
+      "valutazione": 3,
+      "minuti": 16,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Hackett Daniel",
+      "valutazione": 11,
+      "minuti": 16,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Offurum Mezie",
+      "valutazione": 4,
+      "minuti": 27,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "Deangeli Lodovico",
+      "valutazione": 1,
+      "minuti": 17,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Brifax Lecce",
+      "giocatore": "McGlynn Nick",
+      "valutazione": 6,
+      "minuti": 17,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Mannion Niccolò",
+      "valutazione": 24,
+      "minuti": 26,
+      "valutazione_reale": 24
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Ross Colbey",
+      "valutazione": 13,
+      "minuti": 30,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Bigelow Isaiah",
+      "valutazione": 26,
+      "minuti": 23,
+      "valutazione_reale": 26
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Battle Raequan",
+      "valutazione": 22,
+      "minuti": 34,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Echenique Jaime",
+      "valutazione": 12,
+      "minuti": 19,
+      "valutazione_reale": 12
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Calzavara Andrea",
+      "valutazione": 2,
+      "minuti": 32,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Zampini Federico",
+      "valutazione": 31,
+      "minuti": 27,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Burnell Jason",
+      "valutazione": 11,
+      "minuti": 19,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Samuels Jermaine",
+      "valutazione": 3,
+      "minuti": 22,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Mawugbe Selom",
+      "valutazione": 11,
+      "minuti": 23,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Hale Hunter",
+      "valutazione": 14,
+      "minuti": 28,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Russell DeWayne",
+      "valutazione": 30,
+      "minuti": 37,
+      "valutazione_reale": 30
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Valentine Denzel",
+      "valutazione": 3,
+      "minuti": 25,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Johnson Brandon",
+      "valutazione": 2,
+      "minuti": 25,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Tobey Mike",
+      "valutazione": 14,
+      "minuti": 19,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Moon Xavier",
+      "valutazione": 14,
+      "minuti": 30,
+      "valutazione_reale": 5
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Librizzi Matteo",
+      "valutazione": -2,
+      "minuti": 10,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Faggian Leonardo",
+      "valutazione": -1,
+      "minuti": 13,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Strautins Arturs",
+      "valutazione": 3,
+      "minuti": 24,
+      "valutazione_reale": 1
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Candussi Francesco",
+      "valutazione": 2,
+      "minuti": 14,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Hubb Prentiss",
+      "valutazione": 7,
+      "minuti": 26,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Moore Wendell",
+      "valutazione": 11,
+      "minuti": 18,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Barford Jaylen",
+      "valutazione": 32,
+      "minuti": 36,
+      "valutazione_reale": 32
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "McDermott Sean",
+      "valutazione": 14,
+      "minuti": 33,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Bilan Miro",
+      "valutazione": 20,
+      "minuti": 21,
+      "valutazione_reale": 20
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Watson Glynn",
+      "valutazione": 9,
+      "minuti": 20,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Spissu Marco",
+      "valutazione": 28,
+      "minuti": 27,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Gorham Justin",
+      "valutazione": 5,
+      "minuti": 20,
+      "valutazione_reale": 1
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Alviti Davide",
+      "valutazione": 12,
+      "minuti": 21,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Totè Leonardo",
+      "valutazione": 10,
+      "minuti": 14,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Ramsey Jahmi'us",
+      "valutazione": 13,
+      "minuti": 37,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Olivari Quincy",
+      "valutazione": 18,
+      "minuti": 28,
+      "valutazione_reale": 18
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Thor JT",
+      "valutazione": 11,
+      "minuti": 16,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Brown John",
+      "valutazione": 12,
+      "minuti": 22,
+      "valutazione_reale": 12
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Diouf Mouhamet Rassoul",
+      "valutazione": 4,
+      "minuti": 26,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Galloway Langston",
+      "valutazione": 8,
+      "minuti": 32,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Caupain Troy",
+      "valutazione": 11,
+      "minuti": 29,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Flagg Savion",
+      "valutazione": 2,
+      "minuti": 25,
+      "valutazione_reale": 1
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Alibegovic Mirza",
+      "valutazione": 2,
+      "minuti": 16,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "TT Saronno",
+      "giocatore": "Caruso Guglielmo",
+      "valutazione": 8,
+      "minuti": 18,
+      "valutazione_reale": 6
+    }
+  ]
+}
