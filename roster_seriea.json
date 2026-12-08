@@ -409,8 +409,8 @@
     "nome": "DRINK TEAM",
     "proprietario": "Alectro93",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301937",
-    "creditiRimanenti": 2,
-    "creditiSpesi": 354,
+    "creditiRimanenti": 1,
+    "creditiSpesi": 355,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 6,
     "giocatori": [
@@ -456,7 +456,7 @@
         "codice": "4890/michele-ruzzier",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "si"
       },
       {
@@ -586,18 +586,27 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "A",
+        "giocatore": "ABASS Awudu Abass",
+        "codice": "1/abass-awudu-abass",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "si"
       }
     ],
-    "forumLetto": "2026-11-08T10:47:00.000Z"
+    "forumLetto": "2026-11-26T13:11:00.000Z"
   },
   {
     "nome": "MACCABI RUERO",
     "proprietario": "Sprizzaug",
     "url": "https://fantabasketlive09.blogfree.net/?t=4982321",
-    "creditiRimanenti": 33,
-    "creditiSpesi": 322,
+    "creditiRimanenti": 19,
+    "creditiSpesi": 372,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 5,
+    "recuperoCreditiTagli": 41,
     "giocatori": [
       {
         "ruolo": "GA",
@@ -650,7 +659,7 @@
         "codice": "9344/alec-peters",
         "crediti": 72,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -770,9 +779,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "A",
+        "giocatore": "MINCHEV Yordan",
+        "codice": "9617/yordan-minchev",
+        "crediti": 50,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-06T10:28:00.000Z"
+    "forumLetto": "2026-11-26T16:30:00.000Z"
   },
   {
     "nome": "PBK DINAMO RONCO",
@@ -971,10 +989,10 @@
     "nome": "CSKA BASKET",
     "proprietario": "Alphonso Ford",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692799",
-    "creditiRimanenti": 67,
-    "creditiSpesi": 315,
+    "creditiRimanenti": 13,
+    "creditiSpesi": 370,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 2,
+    "recuperoCreditiTagli": 3,
     "giocatori": [
       {
         "ruolo": "G",
@@ -1091,8 +1109,9 @@
         "codice": "9348/ze-rik-onyema",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
-        "italiano": "no"
+        "stato": "Ceduto",
+        "italiano": "no",
+        "motivoCessione": "rescissione contrattuale"
       },
       {
         "ruolo": "C",
@@ -1129,18 +1148,27 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "C",
+        "giocatore": "BELLAMY Jerrell",
+        "codice": "9619/jerrell-bellamy",
+        "crediti": 55,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-10-13T07:27:00.000Z"
+    "forumLetto": "2026-12-03T21:22:00.000Z"
   },
   {
     "nome": "CASORZO LAKERS",
     "proprietario": "pazzoide198",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692765",
-    "creditiRimanenti": 60,
-    "creditiSpesi": 336,
+    "creditiRimanenti": 38,
+    "creditiSpesi": 397,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 46,
+    "recuperoCreditiTagli": 85,
     "giocatori": [
       {
         "ruolo": "G",
@@ -1148,7 +1176,7 @@
         "codice": "9330/darius-brown",
         "crediti": 45,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -1211,7 +1239,7 @@
         "codice": "9355/zac-seljaas",
         "crediti": 35,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -1371,16 +1399,34 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "si"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "SMITH Kenneth Speedy",
+        "codice": "9353/speedy-smith",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
+      },
+      {
+        "ruolo": "AC",
+        "giocatore": "COLEMAN Kendal",
+        "codice": "9618/kendal-coleman",
+        "crediti": 60,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-21T12:34:00.000Z"
+    "forumLetto": "2026-12-06T11:18:00.000Z"
   },
   {
     "nome": "FURLEEE",
     "proprietario": "Filo-Gallo95",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692756",
-    "creditiRimanenti": 36,
-    "creditiSpesi": 314,
+    "creditiRimanenti": 34,
+    "creditiSpesi": 316,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 0,
     "giocatori": [
@@ -1453,7 +1499,7 @@
         "codice": "9008/marko-guduric",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -1516,10 +1562,28 @@
         "codice": "9379/giovanni-emejuru",
         "crediti": 1,
         "riconfermato": false,
+        "stato": "Ceduto",
+        "italiano": "si"
+      },
+      {
+        "ruolo": "GA",
+        "giocatore": "CALE",
+        "codice": "",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
+      },
+      {
+        "ruolo": "C",
+        "giocatore": "OKEKE Leonardo",
+        "codice": "6619/leonardo-okeke",
+        "crediti": 1,
+        "riconfermato": false,
         "stato": "Attivo",
         "italiano": "si"
       }
     ],
-    "forumLetto": "2026-09-22T07:03:00.000Z"
+    "forumLetto": "2026-12-06T11:12:00.000Z"
   }
 ]
