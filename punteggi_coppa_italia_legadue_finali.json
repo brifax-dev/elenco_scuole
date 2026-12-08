@@ -1,0 +1,286 @@
+{
+  "turno": "Finali",
+  "serie": "Coppa Italia Legadue",
+  "giocatori": [
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Mannion Niccolò",
+      "valutazione": 24,
+      "minuti": 26,
+      "valutazione_reale": 24
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Ross Colbey",
+      "valutazione": 13,
+      "minuti": 30,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Bigelow Isaiah",
+      "valutazione": 26,
+      "minuti": 23,
+      "valutazione_reale": 26
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Battle Raequan",
+      "valutazione": 22,
+      "minuti": 34,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Echenique Jaime",
+      "valutazione": 12,
+      "minuti": 19,
+      "valutazione_reale": 12
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Calzavara Andrea",
+      "valutazione": 2,
+      "minuti": 32,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Zampini Federico",
+      "valutazione": 31,
+      "minuti": 27,
+      "valutazione_reale": 31
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Burnell Jason",
+      "valutazione": 11,
+      "minuti": 19,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Samuels Jermaine",
+      "valutazione": 3,
+      "minuti": 22,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Famostrano",
+      "giocatore": "Mawugbe Selom",
+      "valutazione": 11,
+      "minuti": 23,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Hale Hunter",
+      "valutazione": 14,
+      "minuti": 28,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Russell DeWayne",
+      "valutazione": 30,
+      "minuti": 37,
+      "valutazione_reale": 30
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Valentine Denzel",
+      "valutazione": 3,
+      "minuti": 25,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Johnson Brandon",
+      "valutazione": 2,
+      "minuti": 25,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Tobey Mike",
+      "valutazione": 14,
+      "minuti": 19,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Moon Xavier",
+      "valutazione": 14,
+      "minuti": 30,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Librizzi Matteo",
+      "valutazione": -2,
+      "minuti": 10,
+      "valutazione_reale": -2
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Faggian Leonardo",
+      "valutazione": -1,
+      "minuti": 13,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Strautins Arturs",
+      "valutazione": 3,
+      "minuti": 24,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Efsane Ҫuko",
+      "giocatore": "Candussi Francesco",
+      "valutazione": 2,
+      "minuti": 14,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Hubb Prentiss",
+      "valutazione": 7,
+      "minuti": 26,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Moore Wendell",
+      "valutazione": 11,
+      "minuti": 18,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Barford Jaylen",
+      "valutazione": 32,
+      "minuti": 36,
+      "valutazione_reale": 32
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "McDermott Sean",
+      "valutazione": 14,
+      "minuti": 33,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Bilan Miro",
+      "valutazione": 20,
+      "minuti": 21,
+      "valutazione_reale": 20
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Watson Glynn",
+      "valutazione": 9,
+      "minuti": 20,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Spissu Marco",
+      "valutazione": 28,
+      "minuti": 27,
+      "valutazione_reale": 28
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Gorham Justin",
+      "valutazione": 5,
+      "minuti": 20,
+      "valutazione_reale": 5
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Alviti Davide",
+      "valutazione": 12,
+      "minuti": 21,
+      "valutazione_reale": 12
+    },
+    {
+      "squadra": "OBA",
+      "giocatore": "Totè Leonardo",
+      "valutazione": 10,
+      "minuti": 14,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Holiday Aaron",
+      "valutazione": 2,
+      "minuti": 27,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Moore Charlie Edward",
+      "valutazione": 25,
+      "minuti": 34,
+      "valutazione_reale": 25
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Edwards Kessler",
+      "valutazione": 11,
+      "minuti": 19,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Onyema Ze'Rik",
+      "valutazione": 14,
+      "minuti": 17,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Olejniczak Dominik",
+      "valutazione": 8,
+      "minuti": 17,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Thompson Darius",
+      "valutazione": 21,
+      "minuti": 17,
+      "valutazione_reale": 21
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Carr Marcus",
+      "valutazione": 0,
+      "minuti": 0,
+      "valutazione_reale": 0
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Alibegovic Amar",
+      "valutazione": 9,
+      "minuti": 20,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Loro Andrea",
+      "valutazione": 4,
+      "minuti": 23,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "La Effe",
+      "giocatore": "Brajkovic Luka",
+      "valutazione": 19,
+      "minuti": 26,
+      "valutazione_reale": 19
+    }
+  ]
+}
