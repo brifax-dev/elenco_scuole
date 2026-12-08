@@ -1,9 +1,9 @@
 {
-  "versione": "1.0.9",
-  "note": "Nuova pagina Genera HTML per l'amministratore: genera i tabellini delle giornate in corso con il servizio dei punteggi locale.",
+  "versione": "1.0.10",
+  "note": "Roster sempre aggiornati dopo la lettura dal forum. Completa formazioni (admin): rilegge ogni volta le formazioni completate in automatico, riconosce la squadra anche senza il nome nel messaggio, trova i giocatori con piccole differenze nel nome.",
   "download": {
-    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.9/Fantabasket-1.0.9.apk",
-    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.9/Fantabasket-1.0.9-windows.zip",
-    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.9/Fantabasket-1.0.9-macos.dmg"
+    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10.apk",
+    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10-windows.zip",
+    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10-macos.dmg"
   }
 }
