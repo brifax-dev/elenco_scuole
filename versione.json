@@ -1,9 +1,9 @@
 {
-  "versione": "1.0.10",
-  "note": "Roster sempre aggiornati dopo la lettura dal forum. Completa formazioni (admin): rilegge ogni volta le formazioni completate in automatico, riconosce la squadra anche senza il nome nel messaggio, trova i giocatori con piccole differenze nel nome.",
+  "versione": "1.0.11",
+  "note": "Completa formazioni e Genera HTML (admin): le formazioni completate in automatico non contano come mancanti; ruoli corretti in panchina e lettura più tollerante dei messaggi del forum.",
   "download": {
-    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10.apk",
-    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10-windows.zip",
-    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.10/Fantabasket-1.0.10-macos.dmg"
+    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11.apk",
+    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11-windows.zip",
+    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11-macos.dmg"
   }
 }
