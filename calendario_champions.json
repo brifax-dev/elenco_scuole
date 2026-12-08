@@ -511,5 +511,62 @@
         "punti": 105
       }
     ]
+  },
+  {
+    "turno": 10,
+    "url": "",
+    "serie": "Champions",
+    "classifica": [
+      {
+        "posizione": 1,
+        "squadra": "Famostrano",
+        "punti": 127
+      },
+      {
+        "posizione": 1,
+        "squadra": "OBA",
+        "punti": 127
+      },
+      {
+        "posizione": 3,
+        "squadra": "Maccabi Ruero",
+        "punti": 122
+      },
+      {
+        "posizione": 4,
+        "squadra": "Drink Team",
+        "punti": 121
+      },
+      {
+        "posizione": 5,
+        "squadra": "CSKA Basket",
+        "punti": 113
+      },
+      {
+        "posizione": 6,
+        "squadra": "La Effe",
+        "punti": 105
+      },
+      {
+        "posizione": 7,
+        "squadra": "Casorzo Lakers",
+        "punti": 98
+      },
+      {
+        "posizione": 8,
+        "squadra": "Monza a Spicchi",
+        "punti": 90
+      },
+      {
+        "posizione": 9,
+        "squadra": "Cag8 Team",
+        "punti": 83
+      },
+      {
+        "posizione": 10,
+        "squadra": "Rasta Panthers",
+        "punti": 80
+      }
+    ]
   }
 ]
