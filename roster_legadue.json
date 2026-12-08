@@ -1171,8 +1171,8 @@
     "nome": "CAG-8 TEAM",
     "proprietario": "Baso23",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692782",
-    "creditiRimanenti": 86,
-    "creditiSpesi": 291,
+    "creditiRimanenti": 85,
+    "creditiSpesi": 292,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 27,
     "giocatori": [
@@ -1263,7 +1263,7 @@
         "codice": "9006/karim-jallow",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -1373,8 +1373,17 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "GA",
+        "giocatore": "CALE",
+        "codice": "",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-09T08:26:00.000Z"
+    "forumLetto": "2026-12-06T11:22:00.000Z"
   }
 ]
