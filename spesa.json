@@ -7,5 +7,14 @@
     "dataInserimento": "2026-12-01T16:50:49.083Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "62ec8111-1b51-4d13-b63d-1d8dabc29818",
+    "prodotto": "Mozzarelle",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-10T16:40:20.657Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
