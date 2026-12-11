@@ -455,8 +455,8 @@
     "nome": "LA EFFE",
     "proprietario": "fabgallagher",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301940",
-    "creditiRimanenti": 160,
-    "creditiSpesi": 222,
+    "creditiRimanenti": 159,
+    "creditiSpesi": 223,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 32,
     "giocatori": [
@@ -493,7 +493,7 @@
         "codice": "7405/leandro-bolmaro",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -650,9 +650,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "RUSSELL Fatts",
+        "codice": "",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-12T15:25:00.000Z"
+    "forumLetto": "2026-12-10T13:22:00.000Z"
   },
   {
     "nome": "BRIFAX LECCE",
