@@ -1,0 +1,190 @@
+{
+  "classifica": [
+    {
+      "posizione": 1,
+      "squadra": "Efsane Ҫuko",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 2,
+      "squadra": "La Effe",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 3,
+      "squadra": "Monza a Spicchi",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 4,
+      "squadra": "Brifax Lecce",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 5,
+      "squadra": "T Saronno",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 6,
+      "squadra": "OBA",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 7,
+      "squadra": "Famostrano",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 8,
+      "squadra": "PBK Dinamo Ronco",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    }
+  ],
+  "statisticheGenerali": [
+    {
+      "statistica": "MIGLIOR ATTACCO",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "MIGLIOR DIFESA",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "MIGLIOR DIFFERENZA CANESTRI",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR ATTACCO",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR DIFESA",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR DIFFERENZA CANESTRI",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    }
+  ],
+  "classificaMarcatori": {
+    "note": "",
+    "giocatori": []
+  },
+  "miglioreQuintettoStagionale": [
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    }
+  ]
+}

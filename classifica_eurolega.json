@@ -1,0 +1,190 @@
+{
+  "classifica": [
+    {
+      "posizione": 1,
+      "squadra": "Maccabi Ruero",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 2,
+      "squadra": "Furleee",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 3,
+      "squadra": "Cag8 Team",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 4,
+      "squadra": "Casorzo Lakers",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 5,
+      "squadra": "CSKA Basket",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 6,
+      "squadra": "Rasta Panthers",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 7,
+      "squadra": "Drink Team",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    },
+    {
+      "posizione": 8,
+      "squadra": "Spritz n Roll",
+      "punti": 0,
+      "giornate": 0,
+      "vinte": 0,
+      "perse": 0,
+      "puntiFatti": 0,
+      "puntiSubiti": 0,
+      "differenza": 0,
+      "mediaPuntiFatti": 0,
+      "mediaPuntiSubiti": 0,
+      "trend": "="
+    }
+  ],
+  "statisticheGenerali": [
+    {
+      "statistica": "MIGLIOR ATTACCO",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "MIGLIOR DIFESA",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "MIGLIOR DIFFERENZA CANESTRI",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR ATTACCO",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR DIFESA",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    },
+    {
+      "statistica": "PEGGIOR DIFFERENZA CANESTRI",
+      "squadra": "",
+      "punti": 0,
+      "media": 0
+    }
+  ],
+  "classificaMarcatori": {
+    "note": "",
+    "giocatori": []
+  },
+  "miglioreQuintettoStagionale": [
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    },
+    {
+      "ruolo": "",
+      "giocatore": "",
+      "squadra": "",
+      "premio": ""
+    }
+  ]
+}

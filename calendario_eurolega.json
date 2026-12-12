@@ -1,0 +1,427 @@
+Ecco l'Eurolega in formato JSON, completo e formattato, pronto da copiare.
+
+json
+
+
+[
+  {
+    "girone": "ANDATA",
+    "turno": 1,
+    "partite": [
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Drink Team",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 2,
+    "partite": [
+      {
+        "casa": "Furleee",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 3,
+    "partite": [
+      {
+        "casa": "Drink Team",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 4,
+    "partite": [
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Drink Team",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 5,
+    "partite": [
+      {
+        "casa": "Furleee",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 6,
+    "partite": [
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Drink Team",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 7,
+    "partite": [
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 8,
+    "partite": [
+      {
+        "casa": "Furleee",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 9,
+    "partite": [
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Drink Team",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 10,
+    "partite": [
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Furleee",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 11,
+    "partite": [
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Furleee",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 12,
+    "partite": [
+      {
+        "casa": "Drink Team",
+        "trasferta": "Furleee",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Maccabi Ruero",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 13,
+    "partite": [
+      {
+        "casa": "Casorzo Lakers",
+        "trasferta": "Rasta Panthers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Cag8 Team",
+        "trasferta": "Drink Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "CSKA Basket",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Furleee",
+        "trasferta": "Spritz n Roll",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 14,
+    "partite": [
+      {
+        "casa": "Rasta Panthers",
+        "trasferta": "Maccabi Ruero",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Spritz n Roll",
+        "trasferta": "Cag8 Team",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Furleee",
+        "trasferta": "Casorzo Lakers",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Drink Team",
+        "trasferta": "CSKA Basket",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  }
+]

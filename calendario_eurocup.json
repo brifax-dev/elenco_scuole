@@ -1,0 +1,424 @@
+json
+
+[
+  {
+    "girone": "ANDATA",
+    "turno": 1,
+    "partite": [
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Famostrano",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 2,
+    "partite": [
+      {
+        "casa": "La Effe",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 3,
+    "partite": [
+      {
+        "casa": "Famostrano",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "OBA",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 4,
+    "partite": [
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Famostrano",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 5,
+    "partite": [
+      {
+        "casa": "La Effe",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 6,
+    "partite": [
+      {
+        "casa": "OBA",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Famostrano",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "ANDATA",
+    "turno": 7,
+    "partite": [
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 8,
+    "partite": [
+      {
+        "casa": "La Effe",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "OBA",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 9,
+    "partite": [
+      {
+        "casa": "OBA",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Famostrano",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 10,
+    "partite": [
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "La Effe",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 11,
+    "partite": [
+      {
+        "casa": "TT Saronno",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "OBA",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "La Effe",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 12,
+    "partite": [
+      {
+        "casa": "Famostrano",
+        "trasferta": "La Effe",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "OBA",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Efsane Ҫuko",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 13,
+    "partite": [
+      {
+        "casa": "Brifax Lecce",
+        "trasferta": "OBA",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Monza a Spicchi",
+        "trasferta": "Famostrano",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "TT Saronno",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "La Effe",
+        "trasferta": "PBK Dinamo Ronco",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  },
+  {
+    "girone": "RITORNO",
+    "turno": 14,
+    "partite": [
+      {
+        "casa": "OBA",
+        "trasferta": "Efsane Ҫuko",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "PBK Dinamo Ronco",
+        "trasferta": "Monza a Spicchi",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "La Effe",
+        "trasferta": "Brifax Lecce",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      },
+      {
+        "casa": "Famostrano",
+        "trasferta": "TT Saronno",
+        "punteggioCasa": "",
+        "punteggioTrasferta": ""
+      }
+    ]
+  }
+]
