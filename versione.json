@@ -1,9 +1,9 @@
 {
-  "versione": "1.0.11",
-  "note": "Completa formazioni e Genera HTML (admin): le formazioni completate in automatico non contano come mancanti; ruoli corretti in panchina e lettura più tollerante dei messaggi del forum.",
+  "versione": "1.0.12",
+  "note": "Eurolega ed Eurocup: formazioni senza il vincolo dei 3 italiani; corretti bonus casa e classifica al salvataggio.",
   "download": {
-    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11.apk",
-    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11-windows.zip",
-    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.11/Fantabasket-1.0.11-macos.dmg"
+    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12.apk",
+    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12-windows.zip",
+    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12-macos.dmg"
   }
 }
