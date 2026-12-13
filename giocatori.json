@@ -1270,5 +1270,23 @@
     "codice": "7447/myles-cale",
     "italiano": "no",
     "ruolo": "GA"
+  },
+  {
+    "nome": "HENDERSON Jaylin",
+    "codice": "9628/jaylin-henderson",
+    "italiano": "no",
+    "ruolo": "G"
+  },
+  {
+    "nome": "LAQUINTANA Tommaso",
+    "codice": "3135/tommaso-laquintana",
+    "italiano": "si",
+    "ruolo": "G"
+  },
+  {
+    "nome": "RUSSELL Daron",
+    "codice": "3135/tommaso-laquintana",
+    "italiano": "no",
+    "ruolo": "G"
   }
 ]
