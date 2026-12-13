@@ -196,10 +196,10 @@
     "nome": "MONZA A SPICCHI",
     "proprietario": "bruno21",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301941",
-    "creditiRimanenti": 55,
-    "creditiSpesi": 326,
+    "creditiRimanenti": 56,
+    "creditiSpesi": 327,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 31,
+    "recuperoCreditiTagli": 33,
     "giocatori": [
       {
         "ruolo": "G",
@@ -216,7 +216,7 @@
         "codice": "9380/gerald-ayayi",
         "crediti": 5,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -401,9 +401,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "AC",
+        "giocatore": "ONYEMA Ze'rik",
+        "codice": "9348/ze-rik-onyema",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-22T11:50:00.000Z"
+    "forumLetto": "2026-12-12T08:26:00.000Z"
   },
   {
     "nome": "DRINK TEAM",
@@ -603,8 +612,8 @@
     "nome": "MACCABI RUERO",
     "proprietario": "Sprizzaug",
     "url": "https://fantabasketlive09.blogfree.net/?t=4982321",
-    "creditiRimanenti": 19,
-    "creditiSpesi": 372,
+    "creditiRimanenti": 18,
+    "creditiSpesi": 373,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 41,
     "giocatori": [
@@ -650,7 +659,7 @@
         "codice": "7405/leandro-bolmaro",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -788,9 +797,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "MASSINBURG CJ",
+        "codice": "6616/c-j-massinburg",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-12-09T18:52:00.000Z"
+    "forumLetto": "2026-12-12T08:27:00.000Z"
   },
   {
     "nome": "PBK DINAMO RONCO",
@@ -989,10 +1007,10 @@
     "nome": "CSKA BASKET",
     "proprietario": "Alphonso Ford",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692799",
-    "creditiRimanenti": 13,
-    "creditiSpesi": 370,
+    "creditiRimanenti": 14,
+    "creditiSpesi": 400,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 3,
+    "recuperoCreditiTagli": 34,
     "giocatori": [
       {
         "ruolo": "G",
@@ -1146,8 +1164,9 @@
         "codice": "9343/chad-brown",
         "crediti": 31,
         "riconfermato": false,
-        "stato": "Attivo",
-        "italiano": "no"
+        "stato": "Ceduto",
+        "italiano": "no",
+        "motivoCessione": "rescissione contrattuale"
       },
       {
         "ruolo": "C",
@@ -1157,9 +1176,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "RUSSELL Daron",
+        "codice": "",
+        "crediti": 30,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-12-03T21:22:00.000Z"
+    "forumLetto": "2026-12-13T18:18:00.000Z"
   },
   {
     "nome": "CASORZO LAKERS",
