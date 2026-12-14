@@ -1,0 +1,566 @@
+{
+  "turno": 1,
+  "serie": "Eurolega",
+  "giocatori": [
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Ross Colbey",
+      "valutazione": 33,
+      "minuti": 31,
+      "valutazione_reale": 33
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Stevenson Erik",
+      "valutazione": 3,
+      "minuti": 25,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Simonovic Marko",
+      "valutazione": 4,
+      "minuti": 22,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Diop Ousmane",
+      "valutazione": 9,
+      "minuti": 11,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Diarra Aliou",
+      "valutazione": 5,
+      "minuti": 17,
+      "valutazione_reale": 5
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Moore Wendell",
+      "valutazione": 20,
+      "minuti": 22,
+      "valutazione_reale": 20
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Zampini Federico",
+      "valutazione": 17,
+      "minuti": 29,
+      "valutazione_reale": 17
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Minchev Yordan",
+      "valutazione": 8,
+      "minuti": 20,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Chery Valentine",
+      "valutazione": 22,
+      "minuti": 36,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Maccabi Ruero",
+      "giocatore": "Wright Moses",
+      "valutazione": 25,
+      "minuti": 23,
+      "valutazione_reale": 25
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Dowtin Jeff",
+      "valutazione": 15,
+      "minuti": 36,
+      "valutazione_reale": 15
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Frazier Trent",
+      "valutazione": 9,
+      "minuti": 17,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Cale Myles",
+      "valutazione": 8,
+      "minuti": 27,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Hall Devon",
+      "valutazione": 2,
+      "minuti": 13,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Diouf Mouhamet Rassoul",
+      "valutazione": 3,
+      "minuti": 22,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Spissu Marco",
+      "valutazione": 17,
+      "minuti": 28,
+      "valutazione_reale": 17
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Andrews Andrew",
+      "valutazione": 3,
+      "minuti": 22,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Melendez RJ",
+      "valutazione": 36,
+      "minuti": 32,
+      "valutazione_reale": 36
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Alibegovic Amar",
+      "valutazione": 6,
+      "minuti": 15,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "Furleee",
+      "giocatore": "Wiltjer Kyle",
+      "valutazione": 2,
+      "minuti": 11,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Vital Christian",
+      "valutazione": 18,
+      "minuti": 33,
+      "valutazione_reale": 18
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Stevenson Erik",
+      "valutazione": 3,
+      "minuti": 25,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Brown Charles",
+      "valutazione": 23,
+      "minuti": 35,
+      "valutazione_reale": 23
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Olisevicius Osvaldas",
+      "valutazione": 14,
+      "minuti": 24,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Olynyk Kelly",
+      "valutazione": 22,
+      "minuti": 27,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Cappelletti Alessandro",
+      "valutazione": 23,
+      "minuti": 26,
+      "valutazione_reale": 23
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Cale Myles",
+      "valutazione": 8,
+      "minuti": 27,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Chapman Brekkott",
+      "valutazione": 22,
+      "minuti": 36,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Chery Valentine",
+      "valutazione": 22,
+      "minuti": 36,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Cag8 Team",
+      "giocatore": "Bayehe Jordan",
+      "valutazione": 10,
+      "minuti": 20,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Green Erick",
+      "valutazione": 10,
+      "minuti": 27,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Coleman Kendal",
+      "valutazione": 11,
+      "minuti": 25,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Chapman Brekkott",
+      "valutazione": 22,
+      "minuti": 36,
+      "valutazione_reale": 22
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Brajkovic Luka",
+      "valutazione": 15,
+      "minuti": 30,
+      "valutazione_reale": 15
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Tobey Mike",
+      "valutazione": 14,
+      "minuti": 24,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Moretti Davide",
+      "valutazione": -1,
+      "minuti": 8,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Smith Speedy",
+      "valutazione": 11,
+      "minuti": 27,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Bigelow Isaiah",
+      "valutazione": 4,
+      "minuti": 19,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Nikolic Stefan",
+      "valutazione": 8,
+      "minuti": 27,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Casorzo Lakers",
+      "giocatore": "Echenique Jaime",
+      "valutazione": -6,
+      "minuti": 9,
+      "valutazione_reale": -6
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Mannion Niccolò",
+      "valutazione": 13,
+      "minuti": 28,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Holiday Aaron",
+      "valutazione": 3,
+      "minuti": 23,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Edwards Kessler",
+      "valutazione": 3,
+      "minuti": 15,
+      "valutazione_reale": 3
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Tessitori Amedeo",
+      "valutazione": 11,
+      "minuti": 21,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Bilan Miro",
+      "valutazione": 26,
+      "minuti": 26,
+      "valutazione_reale": 26
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Moore Charlie Edward",
+      "valutazione": 31,
+      "minuti": 31,
+      "valutazione_reale": 31
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Moon Xavier",
+      "valutazione": 12,
+      "minuti": 28,
+      "valutazione_reale": 12
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Alston Derrick",
+      "valutazione": 14,
+      "minuti": 17,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Loro Andrea",
+      "valutazione": 13,
+      "minuti": 25,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "CSKA Basket",
+      "giocatore": "Totè Leonardo",
+      "valutazione": 2,
+      "minuti": 10,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Caupain Troy",
+      "valutazione": 14,
+      "minuti": 31,
+      "valutazione_reale": 14
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Cappelletti Alessandro",
+      "valutazione": 23,
+      "minuti": 26,
+      "valutazione_reale": 23
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Barford Jaylen",
+      "valutazione": 9,
+      "minuti": 27,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Jakimovski Andrej",
+      "valutazione": 36,
+      "minuti": 29,
+      "valutazione_reale": 36
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Spencer Skylar",
+      "valutazione": 10,
+      "minuti": 20,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Davis Corey",
+      "valutazione": 4,
+      "minuti": 26,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Bucarelli Lorenzo",
+      "valutazione": -6,
+      "minuti": 22,
+      "valutazione_reale": -6
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Roby Isaiah",
+      "valutazione": 17,
+      "minuti": 18,
+      "valutazione_reale": 17
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Ferrari Francesco",
+      "valutazione": 6,
+      "minuti": 21,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "Rasta Panthers",
+      "giocatore": "Mawugbe Selom",
+      "valutazione": 7,
+      "minuti": 21,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Russell DeWayne",
+      "valutazione": 15,
+      "minuti": 27,
+      "valutazione_reale": 15
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Hale Hunter",
+      "valutazione": 29,
+      "minuti": 27,
+      "valutazione_reale": 29
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Watson Glynn",
+      "valutazione": 16,
+      "minuti": 22,
+      "valutazione_reale": 16
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Offurum Mezie",
+      "valutazione": 17,
+      "minuti": 34,
+      "valutazione_reale": 17
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Olejniczak Dominik",
+      "valutazione": 11,
+      "minuti": 23,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Mascolo Bruno",
+      "valutazione": 13,
+      "minuti": 25,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Valentine Denzel",
+      "valutazione": 9,
+      "minuti": 26,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Abass Abass Awudu",
+      "valutazione": 6,
+      "minuti": 18,
+      "valutazione_reale": 6
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Veronesi Giovanni",
+      "valutazione": 10,
+      "minuti": 14,
+      "valutazione_reale": 10
+    },
+    {
+      "squadra": "Drink Team",
+      "giocatore": "Eboua Paul",
+      "valutazione": 2,
+      "minuti": 17,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Visconti Riccardo",
+      "valutazione": -1,
+      "minuti": 10,
+      "valutazione_reale": -1
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Mascolo Bruno",
+      "valutazione": 13,
+      "minuti": 25,
+      "valutazione_reale": 13
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Seljaas Zac",
+      "valutazione": -5,
+      "minuti": 13,
+      "valutazione_reale": -5
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Parks Jordan",
+      "valutazione": 7,
+      "minuti": 34,
+      "valutazione_reale": 7
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Tessitori Amedeo",
+      "valutazione": 11,
+      "minuti": 21,
+      "valutazione_reale": 11
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Candi Leonardo",
+      "valutazione": 9,
+      "minuti": 26,
+      "valutazione_reale": 9
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Flaccadori Diego",
+      "valutazione": 4,
+      "minuti": 19,
+      "valutazione_reale": 4
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Grazulis Andrejs",
+      "valutazione": 8,
+      "minuti": 25,
+      "valutazione_reale": 8
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Ricci Giampaolo",
+      "valutazione": 2,
+      "minuti": 21,
+      "valutazione_reale": 2
+    },
+    {
+      "squadra": "Spritz n Roll",
+      "giocatore": "Bellamy Jerrell",
+      "valutazione": 12,
+      "minuti": 26,
+      "valutazione_reale": 12
+    }
+  ]
+}
