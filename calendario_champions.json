@@ -568,5 +568,62 @@
         "punti": 80
       }
     ]
+  },
+  {
+    "turno": 11,
+    "url": "",
+    "serie": "Champions",
+    "classifica": [
+      {
+        "posizione": 1,
+        "squadra": "Brifax Lecce",
+        "punti": 127
+      },
+      {
+        "posizione": 2,
+        "squadra": "Maccabi Ruero",
+        "punti": 119
+      },
+      {
+        "posizione": 3,
+        "squadra": "Efsane Ҫuko",
+        "punti": 118
+      },
+      {
+        "posizione": 4,
+        "squadra": "Rasta Panthers",
+        "punti": 110
+      },
+      {
+        "posizione": 4,
+        "squadra": "Drink Team",
+        "punti": 110
+      },
+      {
+        "posizione": 6,
+        "squadra": "CSKA Basket",
+        "punti": 100
+      },
+      {
+        "posizione": 7,
+        "squadra": "Monza a Spicchi",
+        "punti": 98
+      },
+      {
+        "posizione": 7,
+        "squadra": "Casorzo Lakers",
+        "punti": 98
+      },
+      {
+        "posizione": 9,
+        "squadra": "Cag8 Team",
+        "punti": 97
+      },
+      {
+        "posizione": 10,
+        "squadra": "Famostrano",
+        "punti": 89
+      }
+    ]
   }
 ]
