@@ -25,5 +25,14 @@
     "dataInserimento": "2026-12-14T15:58:51.235Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "b9064878-37ef-4097-b892-11eddf1420be",
+    "prodotto": "Pane",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-14T15:59:03.492Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
