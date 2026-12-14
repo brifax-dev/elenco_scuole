@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "abd3c063-44b6-4924-8214-34c0249a5246",
+    "prodotto": "Affettato",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-14T15:58:38.493Z",
+    "dataAcquisto": "",
+    "compratore": ""
+  }
+]
