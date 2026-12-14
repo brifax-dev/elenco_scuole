@@ -43,5 +43,14 @@
     "dataInserimento": "2026-12-14T15:59:11.926Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "1ef646e4-b948-45fe-aa32-9b187eb49643",
+    "prodotto": "Wurstel",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-14T15:59:21.227Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
