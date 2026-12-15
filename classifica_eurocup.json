@@ -21,10 +21,10 @@
       "giornate": 1,
       "vinte": 1,
       "perse": 0,
-      "puntiFatti": 130,
+      "puntiFatti": 153,
       "puntiSubiti": 99,
-      "differenza": 31,
-      "mediaPuntiFatti": 130,
+      "differenza": 54,
+      "mediaPuntiFatti": 153,
       "mediaPuntiSubiti": 99,
       "trend": "▼"
     },
@@ -78,10 +78,10 @@
       "vinte": 0,
       "perse": 1,
       "puntiFatti": 99,
-      "puntiSubiti": 130,
-      "differenza": -31,
+      "puntiSubiti": 153,
+      "differenza": -54,
       "mediaPuntiFatti": 99,
-      "mediaPuntiSubiti": 130,
+      "mediaPuntiSubiti": 153,
       "trend": "▼"
     },
     {
@@ -128,9 +128,9 @@
     },
     {
       "statistica": "MIGLIOR DIFFERENZA CANESTRI",
-      "squadra": "Brifax Lecce",
-      "punti": 40,
-      "media": 40
+      "squadra": "Efsane Ҫuko",
+      "punti": 54,
+      "media": 54
     },
     {
       "statistica": "PEGGIOR ATTACCO",
@@ -146,9 +146,9 @@
     },
     {
       "statistica": "PEGGIOR DIFFERENZA CANESTRI",
-      "squadra": "Monza a Spicchi",
-      "punti": -40,
-      "media": -40
+      "squadra": "La Effe",
+      "punti": -54,
+      "media": -54
     }
   ],
   "classificaMarcatori": {
