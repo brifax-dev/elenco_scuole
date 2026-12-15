@@ -1,23 +1,5 @@
 [
   {
-    "id": "abd3c063-44b6-4924-8214-34c0249a5246",
-    "prodotto": "Affettato",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:58:38.493Z",
-    "dataAcquisto": "2026-12-14T17:56:00.980Z",
-    "compratore": "Fabrizio"
-  },
-  {
-    "id": "5524f795-9340-426a-88a5-79b4b8f9399d",
-    "prodotto": "Latte",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:58:44.543Z",
-    "dataAcquisto": "2026-12-14T17:51:59.362Z",
-    "compratore": "Fabrizio"
-  },
-  {
     "id": "5a30f914-0755-4422-a1c9-32a07849a726",
     "prodotto": "Frutta",
     "quantita": 1,
@@ -25,15 +7,6 @@
     "dataInserimento": "2026-12-14T15:58:51.235Z",
     "dataAcquisto": "",
     "compratore": ""
-  },
-  {
-    "id": "b9064878-37ef-4097-b892-11eddf1420be",
-    "prodotto": "Pane",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:59:03.492Z",
-    "dataAcquisto": "2026-12-14T17:53:42.976Z",
-    "compratore": "Fabrizio"
   },
   {
     "id": "af8ab318-6483-485a-9a1b-5a06872f1a9b",
