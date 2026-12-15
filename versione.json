@@ -1,9 +1,9 @@
 {
-  "versione": "1.0.12",
-  "note": "Eurolega ed Eurocup: formazioni senza il vincolo dei 3 italiani; corretti bonus casa e classifica al salvataggio.",
+  "versione": "1.0.13",
+  "note": "Eurolega ed Eurocup: classifica e calendario, poi il tabellone dei playoff (semifinali al meglio delle 3 e finali).",
   "download": {
-    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12.apk",
-    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12-windows.zip",
-    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.12/Fantabasket-1.0.12-macos.dmg"
+    "android": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.13/Fantabasket-1.0.13.apk",
+    "windows": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.13/Fantabasket-1.0.13-windows.zip",
+    "macos": "https://github.com/brifax-dev/elenco_scuole/releases/download/app-v1.0.13/Fantabasket-1.0.13-macos.dmg"
   }
 }
