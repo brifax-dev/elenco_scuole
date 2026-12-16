@@ -25,5 +25,14 @@
     "dataInserimento": "2026-12-16T14:34:19.693Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "3bbe72de-79cd-4647-a88f-6ae55dbea6aa",
+    "prodotto": "Nutella",
+    "quantita": 1,
+    "richiedente": "Giulia",
+    "dataInserimento": "2026-12-16T18:28:06.108Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
