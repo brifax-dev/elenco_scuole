@@ -34,5 +34,14 @@
     "dataInserimento": "2026-12-16T18:28:06.108Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "997033c2-7a89-4410-b36c-de06297dfc87",
+    "prodotto": "Banane",
+    "quantita": 1,
+    "richiedente": "Giulia",
+    "dataInserimento": "2026-12-16T18:28:20.102Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
