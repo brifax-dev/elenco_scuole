@@ -9,24 +9,6 @@
     "compratore": ""
   },
   {
-    "id": "af8ab318-6483-485a-9a1b-5a06872f1a9b",
-    "prodotto": "Tonno",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:59:11.926Z",
-    "dataAcquisto": "2026-12-15T00:00:25.665Z",
-    "compratore": "Fabrizio"
-  },
-  {
-    "id": "1ef646e4-b948-45fe-aa32-9b187eb49643",
-    "prodotto": "Wurstel",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:59:21.227Z",
-    "dataAcquisto": "2026-12-15T00:00:27.513Z",
-    "compratore": "Fabrizio"
-  },
-  {
     "id": "41d9878e-6c14-46ec-b3be-00515917839b",
     "prodotto": "Acqua",
     "quantita": 1,
