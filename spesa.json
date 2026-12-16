@@ -16,5 +16,14 @@
     "dataInserimento": "2026-12-14T15:59:33.268Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "2d8eb9dd-9b3a-4c5b-ba3a-215cfc601afb",
+    "prodotto": "Fogli",
+    "quantita": 1,
+    "richiedente": "Eleonora",
+    "dataInserimento": "2026-12-16T14:34:19.693Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
