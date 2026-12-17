@@ -1,14 +1,5 @@
 [
   {
-    "id": "41d9878e-6c14-46ec-b3be-00515917839b",
-    "prodotto": "Acqua",
-    "quantita": 1,
-    "richiedente": "Fabrizio",
-    "dataInserimento": "2026-12-14T15:59:33.268Z",
-    "dataAcquisto": "2026-12-16T18:27:55.174Z",
-    "compratore": "Giulia"
-  },
-  {
     "id": "2d8eb9dd-9b3a-4c5b-ba3a-215cfc601afb",
     "prodotto": "Fogli",
     "quantita": 1,
