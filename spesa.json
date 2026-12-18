@@ -34,5 +34,14 @@
     "dataInserimento": "2026-12-18T08:28:46.105Z",
     "dataAcquisto": "",
     "compratore": ""
+  },
+  {
+    "id": "269a822b-8b66-4bcd-bc9c-852ab936845e",
+    "prodotto": "Maionese",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-18T08:28:53.908Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
