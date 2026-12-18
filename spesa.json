@@ -25,5 +25,14 @@
     "dataInserimento": "2026-12-16T18:28:20.102Z",
     "dataAcquisto": "2026-12-18T07:29:55.559Z",
     "compratore": "Fabrizio"
+  },
+  {
+    "id": "cef3cfb8-cca5-4820-8042-30cb8aa60ffe",
+    "prodotto": "Salatini",
+    "quantita": 1,
+    "richiedente": "Fabrizio",
+    "dataInserimento": "2026-12-18T08:28:46.105Z",
+    "dataAcquisto": "",
+    "compratore": ""
   }
 ]
