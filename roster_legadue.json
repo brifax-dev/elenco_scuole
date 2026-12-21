@@ -151,10 +151,10 @@
     "nome": "TT SARONNO",
     "proprietario": "AlexD12",
     "url": "https://fantabasketlive09.blogfree.net/?t=6649971",
-    "creditiRimanenti": 60,
-    "creditiSpesi": 301,
+    "creditiRimanenti": 80,
+    "creditiSpesi": 302,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 11,
+    "recuperoCreditiTagli": 32,
     "giocatori": [
       {
         "ruolo": "G",
@@ -262,8 +262,9 @@
         "codice": "9343/chad-brown",
         "crediti": 21,
         "riconfermato": false,
-        "stato": "Attivo",
-        "italiano": "no"
+        "stato": "Ceduto",
+        "italiano": "no",
+        "motivoCessione": "rescissione contrattuale"
       },
       {
         "ruolo": "C",
@@ -300,9 +301,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "C",
+        "giocatore": "SAMUEL",
+        "codice": "",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-07T12:48:00.000Z"
+    "forumLetto": "2026-12-18T08:43:00.000Z"
   },
   {
     "nome": "EFSANE ҪUKO",
