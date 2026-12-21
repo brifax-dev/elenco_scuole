@@ -1193,10 +1193,10 @@
     "nome": "CASORZO LAKERS",
     "proprietario": "pazzoide198",
     "url": "https://fantabasketlive09.blogfree.net/?t=3692765",
-    "creditiRimanenti": 38,
-    "creditiSpesi": 397,
+    "creditiRimanenti": 52,
+    "creditiSpesi": 396,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 85,
+    "recuperoCreditiTagli": 100,
     "giocatori": [
       {
         "ruolo": "G",
@@ -1313,8 +1313,9 @@
         "codice": "9349/mike-tobey",
         "crediti": 15,
         "riconfermato": false,
-        "stato": "Attivo",
-        "italiano": "no"
+        "stato": "Ceduto",
+        "italiano": "no",
+        "motivoCessione": "rescissione contrattuale"
       },
       {
         "ruolo": "C",
@@ -1445,9 +1446,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "DURHAM Aljami",
+        "codice": "9009/aljami-durham",
+        "crediti": 1,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-12-06T11:18:00.000Z"
+    "forumLetto": "2026-12-18T18:01:00.000Z"
   },
   {
     "nome": "FURLEEE",
