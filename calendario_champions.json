@@ -625,5 +625,62 @@
         "punti": 89
       }
     ]
+  },
+  {
+    "turno": 12,
+    "url": "",
+    "serie": "Champions",
+    "classifica": [
+      {
+        "posizione": 1,
+        "squadra": "Cag8 Team",
+        "punti": 149
+      },
+      {
+        "posizione": 2,
+        "squadra": "Monza a Spicchi",
+        "punti": 116
+      },
+      {
+        "posizione": 3,
+        "squadra": "OBA",
+        "punti": 114
+      },
+      {
+        "posizione": 3,
+        "squadra": "Maccabi Ruero",
+        "punti": 114
+      },
+      {
+        "posizione": 3,
+        "squadra": "Casorzo Lakers",
+        "punti": 114
+      },
+      {
+        "posizione": 6,
+        "squadra": "CSKA Basket",
+        "punti": 110
+      },
+      {
+        "posizione": 6,
+        "squadra": "Drink Team",
+        "punti": 110
+      },
+      {
+        "posizione": 8,
+        "squadra": "Famostrano",
+        "punti": 104
+      },
+      {
+        "posizione": 9,
+        "squadra": "Spritz n Roll",
+        "punti": 94
+      },
+      {
+        "posizione": 10,
+        "squadra": "Efsane Ҫuko",
+        "punti": 92
+      }
+    ]
   }
 ]
