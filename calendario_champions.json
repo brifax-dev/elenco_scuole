@@ -682,5 +682,62 @@
         "punti": 92
       }
     ]
+  },
+  {
+    "turno": 13,
+    "url": "",
+    "serie": "Champions",
+    "classifica": [
+      {
+        "posizione": 1,
+        "squadra": "PBK Dinamo Ronco",
+        "punti": 125
+      },
+      {
+        "posizione": 2,
+        "squadra": "Furleee",
+        "punti": 119
+      },
+      {
+        "posizione": 3,
+        "squadra": "OBA",
+        "punti": 117
+      },
+      {
+        "posizione": 4,
+        "squadra": "Cag8 Team",
+        "punti": 116
+      },
+      {
+        "posizione": 4,
+        "squadra": "CSKA Basket",
+        "punti": 116
+      },
+      {
+        "posizione": 6,
+        "squadra": "Rasta Panthers",
+        "punti": 115
+      },
+      {
+        "posizione": 7,
+        "squadra": "Brifax Lecce",
+        "punti": 107
+      },
+      {
+        "posizione": 8,
+        "squadra": "Maccabi Ruero",
+        "punti": 106
+      },
+      {
+        "posizione": 9,
+        "squadra": "TT Saronno",
+        "punti": 101
+      },
+      {
+        "posizione": 9,
+        "squadra": "Monza a Spicchi",
+        "punti": 101
+      }
+    ]
   }
 ]
