@@ -366,26 +366,26 @@
       {
         "casa": "Monza a Spicchi",
         "trasferta": "Rasta Panthers",
-        "punteggioCasa": "",
-        "punteggioTrasferta": ""
+        "punteggioCasa": "106",
+        "punteggioTrasferta": "115"
       },
       {
         "casa": "Casorzo Lakers",
         "trasferta": "CSKA Basket",
-        "punteggioCasa": "",
-        "punteggioTrasferta": ""
+        "punteggioCasa": "70",
+        "punteggioTrasferta": "116"
       },
       {
         "casa": "Maccabi Ruero",
         "trasferta": "Furleee",
-        "punteggioCasa": "",
-        "punteggioTrasferta": ""
+        "punteggioCasa": "111",
+        "punteggioTrasferta": "119"
       },
       {
         "casa": "Drink Team",
         "trasferta": "PBK Dinamo Ronco",
-        "punteggioCasa": "",
-        "punteggioTrasferta": ""
+        "punteggioCasa": "60",
+        "punteggioTrasferta": "125"
       }
     ]
   },
