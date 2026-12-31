@@ -318,10 +318,10 @@
     "nome": "EFSANE ҪUKO",
     "proprietario": "KMS2171",
     "url": "https://fantabasketlive09.blogfree.net/?t=6459122",
-    "creditiRimanenti": 120,
+    "creditiRimanenti": 123,
     "creditiSpesi": 233,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 3,
+    "recuperoCreditiTagli": 6,
     "giocatori": [
       {
         "ruolo": "G",
@@ -468,7 +468,7 @@
         "italiano": "no"
       }
     ],
-    "forumLetto": "2026-09-21T07:17:00.000Z"
+    "forumLetto": "2026-12-29T11:06:00.000Z"
   },
   {
     "nome": "LA EFFE",
