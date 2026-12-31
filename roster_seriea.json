@@ -196,8 +196,8 @@
     "nome": "MONZA A SPICCHI",
     "proprietario": "bruno21",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301941",
-    "creditiRimanenti": 56,
-    "creditiSpesi": 329,
+    "creditiRimanenti": 32,
+    "creditiSpesi": 353,
     "bonusMercato": 50,
     "recuperoCreditiTagli": 35,
     "giocatori": [
@@ -235,7 +235,7 @@
         "codice": "6993/langston-galloway",
         "crediti": 1,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -428,9 +428,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "G",
+        "giocatore": "MOORE Taze",
+        "codice": "",
+        "crediti": 24,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-12-27T12:13:00.000Z"
+    "forumLetto": "2026-12-30T15:41:00.000Z"
   },
   {
     "nome": "DRINK TEAM",
