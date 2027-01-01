@@ -695,10 +695,10 @@
     "nome": "BRIFAX LECCE",
     "proprietario": "Brifax",
     "url": "https://fantabasketlive09.blogfree.net/?t=6301939",
-    "creditiRimanenti": 119,
-    "creditiSpesi": 235,
+    "creditiRimanenti": 40,
+    "creditiSpesi": 320,
     "bonusMercato": 50,
-    "recuperoCreditiTagli": 4,
+    "recuperoCreditiTagli": 10,
     "giocatori": [
       {
         "ruolo": "G",
@@ -760,7 +760,7 @@
         "codice": "9381/trentyn-flowers",
         "crediti": 12,
         "riconfermato": false,
-        "stato": "Attivo",
+        "stato": "Ceduto",
         "italiano": "no"
       },
       {
@@ -888,9 +888,18 @@
         "riconfermato": false,
         "stato": "Attivo",
         "italiano": "no"
+      },
+      {
+        "ruolo": "AC",
+        "giocatore": "AMZIL Moustapha",
+        "codice": "9636/moustapha-amzil",
+        "crediti": 85,
+        "riconfermato": false,
+        "stato": "Attivo",
+        "italiano": "no"
       }
     ],
-    "forumLetto": "2026-11-07T12:50:00.000Z"
+    "forumLetto": "2027-01-01T10:22:00.000Z"
   },
   {
     "nome": "SPRITZ&ROLL",
